@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image" href="images/home page pic.jpg">
+  
+
+</head>
+<body>
+    
+  <div class="navbar">
+
+    <div class="nav-container">
+
+      
+      <div class="logo" style="font-family: cursive;" ><b>🌿🌿LeafNest🌿🌿</b></div>
+
+
+
+      <div class="nav-list">
+        
+      <ul style="list-style-type: none;">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="plantguide.html">Plants</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    
+      </div>
+     
+
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+ <h1 style="font-family: Georgia, 'Times New Roman', Times, serif; color: rgb(17, 44, 92);">Smart Water Calculator💧</h1>
+ <br>
+
+<div class="fardin">
+<label>Plant Type:</label>
+<select id="plantType" style="font-family: cursive; height: 50px;width: 100px;">
+    <option value="Aloe Vera">Aloe Vera</option>
+    <option value="Rose">Rose</option>
+    <option value="Hibiscus">Hibiscus</option>
+    <option value="Cactus">Cactus</option>
+</select>
+
+<br><br>
+
+<label >Sunlight:</label>
+<select id="sunHours" style="font-family: cursive; height: 50px;width: 100px;">
+    <option value="2">2 Hours</option>
+    <option value="4">4 Hours</option>
+    <option value="6">6 Hours</option>
+</select>
+
+<br><br>
+
+<label>Temperature: <span id="tempValue">25</span>°C</label>
+
+<br>
+
+<input type="range"
+       id="temperature"
+       min="15"
+       max="40"
+       value="25"
+       oninput="document.getElementById('tempValue').innerText = this.value">
+
+<br><br>
+
+<button onclick="calculate()">Calculate</button>
+
+
+<script src="script.js"></script>
+<br>
+  
+<div id="resultBox">
+<script>
+function calculate() {
+
+    let flower = document.getElementById("plantType").value;
+    let time = Number(document.getElementById("sunHours").value);
+    let temperature = Number(document.getElementById("temperature").value);
+
+    let water;
+    let temp;
+
+    if (flower == "Aloe Vera") {
+        water = 150;
+        temp = "18–30°C";
+    }
+    else if (flower == "Rose") {
+        water = 500;
+        temp = "15–27°C";
+    }
+    else if (flower == "Hibiscus") {
+        water = 600;
+        temp = "18–30°C";
+    }
+    else if (flower == "Cactus") {
+        water = 100;
+        temp = "18–32°C";
+    }
+
+    // Temperature
+    if (temperature > 30) {
+        water = water + 50;
+    }
+
+    // Sunlight
+    if (time == 6) {
+        water = water + 50;
+    }
+    else if (time == 2) {
+        water = water - 20;
+    }
+
+    document.getElementById("resultBox").innerHTML =
+        flower + " needs " + water + " ml of water 💧, " +
+        time + " hours of sunlight ☀️ and suitable temperature is " +
+        temp + " 🌡️.";
+}
+</script>
+</div>
+
+
+ <footer class="footer" style="color: rgb(177, 225, 187);">
+    <h3>🌿 LeafNest</h3>
+    <p>Your Smart Plant Care Companion</p>
+    <p class="quote">
+        🌱 A plant today is a better tomorrow. Let's grow together! 🌱
+    </p>
+    <p>
+        © 2026 LeafNest. All Rights Reserved.
+    </p>
+</footer>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

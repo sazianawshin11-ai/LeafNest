@@ -1,0 +1,128 @@
+
+* { margin:0; padding:0; }
+body { font-family:sans-serif; background:#fafefa; color:#1e3a2f; }
+
+
+
+.navbar { background-color:#bff0a0; padding: 10px;}
+
+
+.nav-container {  margin:0 auto; display:flex;  padding:0 24px; }
+
+
+.nav-list li:hover{
+    background-color: #f87d36;
+}
+
+.nav-list li { 
+     margin:0 auto; display:inline-flex;  padding:0 24px; }
+.hero{ font-family:Arial, Helvetica, sans-serif;
+    background-image:url(images/home.jpg),
+    url(images/home.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:relative;
+    padding: 400px 100px 200px;
+    color: #e1fbd2;
+    text-align: center;
+    
+}
+
+.hero{
+    font-weight: bold;
+    font-size: 100px px;
+}
+.cal-result{ background-color: #d4f7e4;padding: 1%; border-radius:20px;
+    #resultBox{min-height: 120px;}
+
+}
+
+
+.container { margin:auto; 
+    padding:20px; 
+    border: 2px solid rgb(41, 11, 11);
+    background-color: rgb(186, 186, 186);
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 30px;
+    
+    font-family: cursive;
+    }
+
+table,th,td{
+    border-collapse: collapse;
+    border: 1px solid black;
+    height: 5px;
+    margin: auto;
+
+}
+th{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+tr:nth-child(2n+2){
+    background-color: #9fcca5;
+}
+
+footer{
+    background-color:rgb(20, 29, 20);
+    color: black;
+
+
+    left: 0;
+    bottom: 0;
+    
+    width: 100%;
+    text-align: center;
+
+
+}
+.risha{  margin:auto; 
+    padding:20px; 
+    border: 2px solid rgb(43, 4, 4);
+    background-color: rgb(250, 219, 219);
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 30px;
+    
+    font-family: cursive;
+    }
+    .contact{
+        background-color: #c3efdd;
+    }
+    form{ width: 90%;
+    margin: 20px auto;}
+    form input,label{
+        font-size: 35px;
+        font-weight: bold;
+
+    }
+    button{
+        font-size: 35px;
+        font-weight: bold;
+    }
+    .nothing{ 
+        margin:auto; 
+    padding:20px; 
+    border: 2px solid rgb(41, 11, 11);
+    background-color: rgb(144, 173, 237);
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 30px;
+    
+    font-family: cursive;
+    }
+    #resultBox {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: #e8f5e9;
+    font-size: 20px;
+    text-align: center;
+    box-sizing: border-box;}
+    .plant-img{
+        display: block;
+        margin:auto
+    }
